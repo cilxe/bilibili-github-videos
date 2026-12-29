@@ -9,9 +9,42 @@
 var SPACE_URL = "https://space.bilibili.com/3707042908867025";
 var VIDEOS = [
   {
+    project: "Agent-Reach",
+    bv: "BV1CT2KzREMN",
+    title: "给AI装上眼睛？一条命令读B站小红书推特，近12万星的Agent-Reach",
+    cover: "covers/agent-reach.svg",
+    repo: "Panniantong/Agent-Reach",
+    stars: "近 12 万星",
+    cat: "AI 工具",
+    desc: "一条命令让 AI 助手读搜 B站、小红书、推特、GitHub 等 14 个渠道，不只搜标题还能读评论拉字幕。但不是全都免登录，小红书和 B站字幕要登录，官方建议用小号；PyPI 同名包不是官方的，别装错。本期没实际安装，画面是 GitHub 项目页真实截图。",
+    tags: ["AI Agent", "小红书", "命令行工具", "AI助手"]
+  },
+  {
+    project: "agent-sprite-forge",
+    bv: "BV1MT2WzUEic",
+    title: "一句话做个能玩的2D游戏？这个开源技能包 4 天初创涨近 1 万星",
+    cover: "covers/agent-sprite-forge.svg",
+    repo: "0x0funky/agent-sprite-forge",
+    stars: "4 天涨近 1 万星",
+    cat: "游戏开发",
+    desc: "给 AI 编程助手装的技能包，一句话生成角色、整套动作和地图，还能拼成浏览器里能玩的小游戏。但它自己不会画画，要靠你已有的 AI 订阅，生成花额度，手和脸还得自己盯，MIT 也不覆盖生成图片。",
+    tags: ["2D游戏", "独立游戏", "游戏美术", "AI生成"]
+  },
+  {
+    project: "Smooth",
+    bv: "BV1Ea25z6ExG",
+    title: "Win11任务栏被重做了？3天涨6000多星的玻璃悬浮条",
+    cover: "covers/smooth.svg",
+    repo: "fursonek/smooth",
+    stars: "3 天涨 6000 多星",
+    cat: "系统工具",
+    desc: "Rust 写的 Windows 11 玻璃悬浮条，一个条替代任务栏、开始菜单、Alt+Tab 和快捷设置，中间胶囊展开是主页面板，还能盯 Claude Code/Codex 额度。才 v0.6.0 早期版、exe 未签名、仅 Win11 x64，有 --try 试用模式挨着原任务栏跑、不改系统。",
+    tags: ["Windows 11", "任务栏", "Rust", "桌面美化"]
+  },
+  {
     project: "Orca",
-    bv: "BV1yKSczsEfB",
-    title: "一个AI不够？7天暴涨1.9万星的Orca",
+    bv: "BV1yMS7zeEmR",
+    title: "一个AI不够用？7天暴涨1.9万星的Orca，多agent一起干活",
     cover: "covers/orca.jpg",
     repo: "stablyai/orca",
     stars: "总星约 21.4 万",
@@ -21,7 +54,7 @@ var VIDEOS = [
   },
   {
     project: "Immich",
-    bv: "BV1eXSqzWEuD",
+    bv: "BV1WrS3zmEWA",
     title: "Google相册不用了？12万星开源平替Immich",
     cover: "covers/immich.jpg",
     repo: "immich-app/immich",
@@ -43,7 +76,7 @@ var VIDEOS = [
   },
   {
     project: "RuView",
-    bv: "BV1KkqHBkE6X",
+    bv: "BV1ERUDzEEbe",
     title: "不用穿戴设备，就能测呼吸心跳？11万星RuView",
     cover: "covers/ruview.jpg",
     repo: "ruvnet/RuView",
@@ -66,7 +99,7 @@ var VIDEOS = [
   {
     project: "dsh-Go",
     bv: "BV1ToSczoEMx",
-    title: "手机不用Root，也能跑DeepSeek Agent了",
+    title: "手机不用Root，也能跑DeepSeek Agent了？",
     cover: "covers/dsh-go.jpg",
     repo: "ccch1mneyyy/dsh-Go",
     stars: "一天涨 2025 星",
